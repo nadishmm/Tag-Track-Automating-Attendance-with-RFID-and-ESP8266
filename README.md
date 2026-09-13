@@ -1,0 +1,2 @@
+# Tag-Track-Automating-Attendance-with-RFID-and-ESP8266
+Smart RFID-Arduino system automates attendance for better accuracy, speed, and data integrity.The best technology solutions are the ones that quietly solve problems without adding complexity. Students, teachers, or event organizers don’t need to understand RFID protocols or HTTP requests — they just need to know that attendance is taken instantly
