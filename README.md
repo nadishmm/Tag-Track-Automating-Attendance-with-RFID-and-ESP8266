@@ -44,40 +44,7 @@ Wire library for I2C displays, if applicable
 Wi-Fi library compatible with the selected microcontroller
 Google Apps Script or another cloud backend
 Google Sheets or another database for attendance storage
-⚙️ System Architecture
-                 ┌─────────────────────┐
-                 │    RFID Card        │
-                 └──────────┬──────────┘
-                            │
-                            ▼
-                 ┌─────────────────────┐
-                 │   MFRC522 Reader    │
-                 └──────────┬──────────┘
-                            │
-                            ▼
-                 ┌─────────────────────┐
-                 │ ESP8266 / ESP32     │
-                 │ UID Verification    │
-                 │ Attendance Logic    │
-                 └──────┬────────┬─────┘
-                        │        │
-                        ▼        ▼
-                ┌───────────┐ ┌─────────────┐
-                │  Display  │ │ Wi-Fi       │
-                │  Status   │ │ Connection  │
-                └───────────┘ └──────┬──────┘
-                                    │
-                                    ▼
-                          ┌──────────────────┐
-                          │ Cloud Backend    │
-                          │ / Web App        │
-                          └────────┬─────────┘
-                                   │
-                                   ▼
-                          ┌──────────────────┐
-                          │ Attendance       │
-                          │ Database / Sheet │
-                          └──────────────────┘
+
 🔄 How It Works
 The user taps a registered RFID card near the RFID reader.
 The MFRC522 module reads the card's unique identifier (UID).
